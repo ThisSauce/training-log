@@ -34,8 +34,15 @@ window.PROGRAM = (function () {
     '2026-11-25': { noGame: true, use: [{ id: 'fripm', slot: 'Evening, about 8:15pm', title: 'Workout day: dribbling + repeat sprints' }], note: 'No soccer tonight, so it is a workout day: Friday’s dribbling + air-bike sprints move here (Movati about 8:15–8:55pm, after MATH 1090).' },
     '2026-11-27': { use: [{ id: 'friam', slot: 'Night, about 9pm after work', title: 'Ankles + pull (after work)' }], note: 'Work 8am–4:15pm plus the 5:45–8:30pm shift. Ankles + pull at Movati about 9–9:50pm; dribbling moved to Wednesday. Bed by 11 (leave 6:45am Saturday).' },
     '2026-11-28': { note: 'Passport photos at Walmart after this session (shower at home first).' },
+    '2026-11-30': { skip: ['mon'], note: 'Monday session skipped to study (Homework 8 and the EECS final).' },
     '2026-12-01': { note: 'Research update starts today: heavier calves, Copenhagen reps, reactive balance, hip flexors, carries, shots, Monday max sprints, Sunday intervals instead of long runs. This is week 4, a deload: fewer sets, same intensity. Game + EECS final tomorrow: keep the prime short and get to bed early.' },
-    '2026-12-02': { use: [{ id: 'wedam', drop: ['midprime'] }, { id: 'wedpm' }], note: 'EECS 1022 final 1:30–3:20pm, game tonight. Skip the midday primer (it would land right before the exam); the wake-up is optional, easy movement only. Eat a real meal after the exam, then the normal pre-match primer before kick-off.' },
+    '2026-12-02': { use: [{ id: 'wedam', drop: ['midprime'] }, { id: 'wedpm' }], note: 'EECS 1022 final 1:35–3:15pm, game tonight. Skip the midday primer (it would land right before the exam); the wake-up is optional, easy movement only. Eat a real meal after the exam, then the normal pre-match primer before kick-off.' },
+    '2026-12-12': { use: [{ id: 'sat', drop: ['standcalf', 'sleddrag'] }], note: 'MATH 1019 final tomorrow: shorter session so you can study from 4pm. Leave 1–2 reps in the tank on legs.' },
+    '2026-12-13': { use: [{ id: 'sun', drop: ['intervals'] }], note: 'MATH 1019 final 7–10pm. Easy mobility only: no intervals, no arms session.' },
+    '2026-12-14': { skip: ['mon'], note: 'Monday session skipped: home late from the 1019 final, work this morning, MATH 1090 study after.' },
+    '2026-12-15': { use: [{ id: 'tuepm', slot: 'Late afternoon, about 5pm' }], note: 'No game tomorrow (MATH 1090 final), so no game prime. Pull only, then one hour of 1090 review.' },
+    '2026-12-16': { noGame: true, use: [], note: 'MATH 1090 final 7–10pm: no training and no soccer today.' },
+    '2026-12-17': { skip: ['thuflush'], note: 'No game yesterday, so no recovery flush. Push as normal. Exams are done.' },
   };
   // Frat philanthropy: 100 km of running (Strava-tracked, walking doesn't count) by Nov 30. Easy pace only.
   // plan: date -> km. Slots and placement by weekday (0 = Mon); Thu replaces the flush, Sun replaces the walk/jog.
